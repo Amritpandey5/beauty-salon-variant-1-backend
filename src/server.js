@@ -24,7 +24,7 @@ app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }))
 // ── CORS ───────────────────────────────────────────────────────────────────────
 const allowedOrigins = [
   process.env.CLIENT_URL || 'http://localhost:5173',
-  "https://kw.variant-1.beautisalon.online"
+  "https://kw.variant-1.beautisalon.online","https://beauty-salon-variant-1-frontend.vercel.app"
 ]
 app.use(cors({
   origin: (origin, cb) => {
