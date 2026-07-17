@@ -11,7 +11,7 @@ const sendEmail = async ({ to, subject, html }) => {
 
   try {
     const { data, error } = await resend.emails.send({
-      from: 'Lumière Salon <onboarding@resend.dev>', 
+      from: 'BeautiSalonV1 <booking@beautisalon.online>', 
       to,
       subject,
       html,
